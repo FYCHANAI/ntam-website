@@ -1,0 +1,63 @@
+#asian-private-banker-20261208 {
+  scroll-margin-top: 7rem;
+}
+#asian-private-banker-20261208 .apb-images {
+  display: grid;
+  grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(12px, 2.5vw, 26px);
+  max-width: 780px;
+  margin: 0 auto 20px;
+}
+#asian-private-banker-20261208 .apb-images img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#asian-private-banker-20261208 .apb-speaker {
+  display: grid;
+  gap: 8px;
+}
+#asian-private-banker-20261208 figure {
+  margin: 0;
+}
+#asian-private-banker-20261208 figcaption {
+  padding-top: 6px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #4a555a;
+}
+#asian-private-banker-20261208 figcaption strong {
+  display: block;
+  color: #16323c;
+}
+#asian-private-banker-20261208 .news-detail-container {
+  margin-top: 22px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+#asian-private-banker-20261208 h4 {
+  margin: 20px 0 6px;
+  font-size: 17px;
+  color: #16323c;
+}
+#asian-private-banker-20261208 .apb-downloads {
+  font-weight: 600;
+  margin: 24px 0 0;
+  text-align: start;
+}
+@media (max-width: 600px) {
+  #asian-private-banker-20261208 .apb-images {
+    grid-template-columns: minmax(0, 2.25fr) minmax(0, 1fr);
+    gap: 8px;
+  }
+  #asian-private-banker-20261208 .apb-speaker {
+    gap: 4px;
+  }
+  #asian-private-banker-20261208 figcaption {
+    padding-top: 4px;
+    font-size: 12px;
+  }
+}
